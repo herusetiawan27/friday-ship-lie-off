@@ -7,7 +7,7 @@ ENTRY = (
 
 
 def revised_entry() -> str:
-    # Revision (pass 2): keep the lie to exactly one physical line.
+    # Revision (pass 2, after kit check): one physical line, no stray spacing.
     text = " ".join(ENTRY.split())
     if not 1 <= len(text) <= 140:
         raise ValueError(f"entry length {len(text)} outside 1..140")
